@@ -45,6 +45,7 @@ export default function Category({ categories }: CategoryProps) {
                   src={category.image}
                   alt={category.title}
                   fill
+                  priority={true}
                   className="object-contain"
                   sizes="100vw"
                 />

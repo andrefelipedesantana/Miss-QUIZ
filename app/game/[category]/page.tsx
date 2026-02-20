@@ -50,13 +50,12 @@ export default function GameScreen() {
     return newArray
   }
 
-  // Previne erro de hidratação: só embaralha após o componente montar no cliente
   useEffect(() => {
     setShuffledQuestions(shuffleArray(questions))
     setIsMounted(true)
   }, [questions])
 
-  // Se ainda não montou ou não há questões, evita renderizar conteúdo aleatório
+
   if (!isMounted || shuffledQuestions.length === 0) {
     return (
       <main className="min-h-screen bg-purple-950 flex items-center justify-center text-white">
@@ -238,7 +237,6 @@ export default function GameScreen() {
                 alt="Resultado"
                 fill
                 className="object-contain"
-                priority
               />
             </div>
           )}
