@@ -169,7 +169,7 @@ export default function GameScreen() {
               alt="Pergunta"
               fill
               className="object-contain p-3"
-              priority
+              priority= {true}   
               sizes="(max-width: 768px) 100vw, 600px"
             />
           </div>

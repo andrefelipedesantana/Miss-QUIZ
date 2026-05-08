@@ -1,36 +1,60 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 👑 Miss QUIZ - Quiz de Concursos de Beleza (Projeto Pessoal)
 
-## Getting Started
+👋 Esse projeto nasceu da minha paixão pelo universo dos concursos de beleza! O Miss QUIZ é um jogo de perguntas e respostas temático onde o desafio é reconhecer misses famosas a partir de pistas visuais — como um recorte do vestido ou a silhueta da cintura.
 
-First, run the development server:
+Meu foco aqui foi praticar Next.js com App Router, trabalhar com estado e lógica de jogo no React e criar uma interface bonita e responsiva do zero.
 
+---
+
+## 🚀 Sobre o Projeto
+
+O Miss QUIZ desafia fãs dos concursos a identificar candidatas icônicas do Miss Universo (e outros) por meio de imagens parciais. A cada partida, as perguntas são embaralhadas aleatoriamente, garantindo uma experiência sempre diferente!
+
+## 🛠️ Tecnologias
+
+- **Next.js 16 (App Router)**
+- **React 19 & TypeScript**
+- **Tailwind CSS v4**
+- **Radix UI & shadcn/ui** (Dialog e componentes base)
+
+---
+
+## 🎯 Categorias e Funcionalidades
+
+**Categorias disponíveis:**
+- 👗 **Quem usou o vestido?** — Identifique a miss pelo detalhe do look (16 perguntas)
+- 🌒 **De quem é a silhueta?** — Reconheça a miss pelo contorno da cintura (15 perguntas)
+
+**Como funciona:**
+- Selecione uma categoria na tela inicial
+- Para cada imagem, escolha a opção correta entre 4 alternativas
+- Após responder, um modal revela se acertou ou errou e exibe a foto completa
+- Ao final, veja sua pontuação e escolha jogar novamente ou voltar ao menu
+
+---
+
+## ⚙️ Como Rodar Localmente
+
+É necessário ter o **Node.js** instalado.
+
+**1. Clone o repositório**
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/andrefelipedesantana/Miss-QUIZ.git
+cd Miss-QUIZ
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+**2. Instale as dependências e rode**
+```bash
+npm install
+npm run dev
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+**3. Acesse no navegador**
+```
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+---
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Projeto idealizado por **André Felipe de Santana Conceição** 💜  
+📸 [@ahoba_andrefelipe](https://www.instagram.com/ahoba_andrefelipe/)
